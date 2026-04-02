@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lumière Beauty Studio — premium usługi kosmetyczne: rzęsy, paznokcie, brwi, pielęgnacja skóry. Zarezerwuj wizytę już dziś.">
+  <title>Lumière Beauty Studio — Premium Beauty Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-text">Lumière</span>
+        <span class="nav__logo-sub">Beauty Studio</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#about" class="nav__link">O nas</a></li>
+        <li><a href="#services" class="nav__link">Usługi</a></li>
+        <li><a href="#gallery" class="nav__link">Portfolio</a></li>
+        <li><a href="#testimonials" class="nav__link">Opinie</a></li>
+        <li><a href="#contact" class="nav__link">Kontakt</a></li>
+        <li><a href="#booking" class="nav__link nav__link--cta">Umów wizytę</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="hero">
+    <img class="hero__bg" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1920&q=80" alt="Beauty salon interior" loading="eager">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__tagline animate-fade-up">Premium Beauty Experience</p>
+      <h1 class="hero__title animate-fade-up animate-delay-1">
+        Odkryj piękno,<br>które zachwyca
+      </h1>
+      <p class="hero__subtitle animate-fade-up animate-delay-2">
+        Profesjonalne usługi kosmetyczne w luksusowym wydaniu.
+        Rzęsy, paznokcie, brwi i pielęgnacja skóry — wszystko w jednym miejscu.
+      </p>
+      <div class="hero__actions animate-fade-up animate-delay-3">
+        <a href="#booking" class="btn btn--primary">Umów wizytę</a>
+        <a href="#services" class="btn btn--outline">Nasze usługi</a>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__image-wrapper">
+          <div class="about__image" role="img" aria-label="Wnętrze studia Lumière Beauty">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80" alt="Profesjonalna stylistka w salonie beauty" loading="lazy">
+          </div>
+          <div class="about__accent"></div>
+        </div>
+        <div class="about__content">
+          <span class="section__label">O nas</span>
+          <h2 class="section__title">Piękno to nasza pasja,<br>perfekcja — nasz standard</h2>
+          <p class="about__text">
+            Lumière Beauty Studio to miejsce, gdzie luksus spotyka się z profesjonalizmem.
+            Założone w 2019 roku przez doświadczoną stylistkę Marię Kowalską, nasze studio
+            szybko stało się synonimem najwyższej jakości usług kosmetycznych w mieście.
+          </p>
+          <p class="about__text">
+            Każda wizyta to indywidualnie dopasowane doświadczenie. Korzystamy wyłącznie
+            z certyfikowanych, premium produktów i nieustannie doskonalimy nasze umiejętności,
+            aby zapewnić Ci rezultaty, które mówią same za siebie.
+          </p>
+          <div class="about__stats">
+            <div class="about__stat">
+              <span class="about__stat-number" data-count="2500">0</span>
+              <span class="about__stat-plus">+</span>
+              <span class="about__stat-label">Zadowolonych klientek</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-number" data-count="7">0</span>
+              <span class="about__stat-label">Lat doświadczenia</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-number" data-count="15">0</span>
+              <span class="about__stat-label">Certyfikatów</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">Usługi</span>
+        <h2 class="section__title">Nasza oferta</h2>
+        <p class="section__subtitle">
+          Każda usługa wykonywana jest z najwyższą starannością,
+          przy użyciu produktów premium klasy.
+        </p>
+      </div>
+
+      <div class="services__grid">
+        <!-- Lashes -->
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 40c8-20 20-28 28-30M12 42c6-16 16-24 24-26M16 44c4-12 12-20 20-22M20 46c2-8 8-16 16-18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="44" cy="36" r="3" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Rzęsy</h3>
+          <p class="service-card__desc">
+            Przedłużanie, uzupełnianie i stylizacja rzęs metodami 1:1, objętościową i mega volume.
+            Naturalny lub dramatyczny efekt — Ty wybierasz.
+          </p>
+          <ul class="service-card__prices">
+            <li><span>Rzęsy 1:1 — pełna aplikacja</span><span>od 250 zł</span></li>
+            <li><span>Volume 2-3D</span><span>od 300 zł</span></li>
+            <li><span>Mega Volume 4-6D</span><span>od 350 zł</span></li>
+            <li><span>Uzupełnienie</span><span>od 150 zł</span></li>
+          </ul>
+          <a href="#booking" class="service-card__link">Zarezerwuj &rarr;</a>
+        </div>
+
+        <!-- Nails -->
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 48V20c0-4 2-8 8-8h8c6 0 8 4 8 8v28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M20 32h24M24 24h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <ellipse cx="32" cy="48" rx="12" ry="4" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Paznokcie</h3>
+          <p class="service-card__desc">
+            Manicure hybrydowy, żelowy i klasyczny. Artystyczne zdobienia,
+            french, baby boomer i najnowsze trendy nail art.
+          </p>
+          <ul class="service-card__prices">
+            <li><span>Manicure hybrydowy</span><span>od 120 zł</span></li>
+            <li><span>Przedłużanie żelowe</span><span>od 180 zł</span></li>
+            <li><span>Manicure + pedicure</span><span>od 200 zł</span></li>
+            <li><span>Nail art / zdobienia</span><span>od 20 zł</span></li>
+          </ul>
+          <a href="#booking" class="service-card__link">Zarezerwuj &rarr;</a>
+        </div>
+
+        <!-- Brows -->
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 28c4-8 16-14 28-10M12 32c4-6 12-10 24-8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M36 24c4-2 12-2 20 2M36 28c4-2 10-2 18 2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Brwi</h3>
+          <p class="service-card__desc">
+            Laminacja, henna pudrowa, microblading i architektura brwi.
+            Idealnie wymodelowane brwi to rama dla Twojej twarzy.
+          </p>
+          <ul class="service-card__prices">
+            <li><span>Laminacja brwi</span><span>od 150 zł</span></li>
+            <li><span>Henna pudrowa</span><span>od 180 zł</span></li>
+            <li><span>Microblading</span><span>od 800 zł</span></li>
+            <li><span>Regulacja + stylizacja</span><span>od 60 zł</span></li>
+          </ul>
+          <a href="#booking" class="service-card__link">Zarezerwuj &rarr;</a>
+        </div>
+
+        <!-- Skincare -->
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="20" stroke="currentColor" stroke-width="2"/>
+              <path d="M32 16c0 8-6 12-6 20s3 8 6 8 6 0 6-8-6-12-6-20z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <circle cx="32" cy="36" r="3" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Pielęgnacja skóry</h3>
+          <p class="service-card__desc">
+            Zabiegi oczyszczające, nawilżające, anti-aging i rozświetlające.
+            Indywidualnie dobrana pielęgnacja dla każdego typu skóry.
+          </p>
+          <ul class="service-card__prices">
+            <li><span>Oczyszczanie manualne</span><span>od 200 zł</span></li>
+            <li><span>Peeling chemiczny</span><span>od 250 zł</span></li>
+            <li><span>Mikrodermabrazja</span><span>od 220 zł</span></li>
+            <li><span>Zabieg nawilżający</span><span>od 180 zł</span></li>
+          </ul>
+          <a href="#booking" class="service-card__link">Zarezerwuj &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">Portfolio</span>
+        <h2 class="section__title">Nasze realizacje</h2>
+        <p class="section__subtitle">
+          Każda metamorfoza to dowód na to, że piękno tkwi w detalach.
+        </p>
+      </div>
+
+      <div class="gallery__filter">
+        <button class="gallery__filter-btn active" data-filter="all">Wszystko</button>
+        <button class="gallery__filter-btn" data-filter="lashes">Rzęsy</button>
+        <button class="gallery__filter-btn" data-filter="nails">Paznokcie</button>
+        <button class="gallery__filter-btn" data-filter="brows">Brwi</button>
+        <button class="gallery__filter-btn" data-filter="skin">Pielęgnacja</button>
+      </div>
+
+      <div class="gallery__grid">
+        <div class="gallery__item" data-category="lashes">
+          <img src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?w=600&q=80" alt="Przedłużanie rzęs Volume 3D" loading="lazy">
+          <div class="gallery__item-overlay">
+            <span class="gallery__item-category">Rzęsy</span>
+            <span class="gallery__item-title">Volume 3D</span>
+          </div>
+        </div>
+        <div class="gallery__item gallery__item--tall" data-category="nails">
+          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80" alt="Paznokcie French Ombre" loading="lazy">
+          <div class="gallery__item-overlay">
+            <span class="gallery__item-category">Paznokcie</span>
+            <span class="gallery__item-title">French Ombre</span>
+          </div>
+        </div>
+        <div class="gallery__item" data-category="brows">
+          <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&q=80" alt="Laminacja brwi" loading="lazy">
+          <div class="gallery__item-overlay">
+            <span class="gallery__item-category">Brwi</span>
+            <span class="gallery__item-title">Laminacja</span>
+          </div>
+        </div>
+        <div class="gallery__item" data-category="skin">
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80" alt="Zabieg pielęgnacyjny na twarz" loading="lazy">
+          <div class="gallery__item-overlay">
+            <span class="gallery__item-category">Pielęgnacja</span>
+            <span class="gallery__item-title">Glow Treatment</span>
+          </div>
+        </div>
+        <div class="gallery__item" data-category="lashes">
+          <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=600&q=80" alt="Rzęsy Classic 1:1" loading="lazy">
+          <div class="gallery__item-overlay">
+            <span class="gallery__item-category">Rzęsy</span>
+            <span class="gallery__item-title">Classic 1:1</span>
+          </div>
+        </div>
+        <div class="gallery__item gallery__item--tall" data-category="nails">
+          <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?w=600&q=80" alt="Minimalistyczny nail art" loading="lazy">
+          <div class="gallery__item-overlay">
+            <span class="gallery__item-category">Paznokcie</span>
+            <span class="gallery__item-title">Minimalizm</span>
+          </div>
+        </div>
+        <div class="gallery__item" data-category="brows">
+          <img src="https://images.unsplash.com/photo-1594391894728-00d507845ede?w=600&q=80" alt="Efekt microblading" loading="lazy">
+          <div class="gallery__item-overlay">
+            <span class="gallery__item-category">Brwi</span>
+            <span class="gallery__item-title">Microblading</span>
+          </div>
+        </div>
+        <div class="gallery__item" data-category="skin">
+          <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=600&q=80" alt="Peeling chemiczny — efekt" loading="lazy">
+          <div class="gallery__item-overlay">
+            <span class="gallery__item-category">Pielęgnacja</span>
+            <span class="gallery__item-title">Peeling chemiczny</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">Opinie</span>
+        <h2 class="section__title">Co mówią nasze klientki</h2>
+      </div>
+
+      <div class="testimonials__grid">
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__text">
+            "Od kiedy odkryłam Lumière, nie wyobrażam sobie chodzić gdzie indziej.
+            Rzęsy wyglądają naturalnie i trzymają się idealnie. Maria jest prawdziwą artystką!"
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">AK</div>
+            <div>
+              <span class="testimonial-card__name">Anna Kowalczyk</span>
+              <span class="testimonial-card__service">Rzęsy Volume 2D</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__text">
+            "Najlepszy manicure w mieście! Paznokcie wyglądają perfekcyjnie przez 3 tygodnie
+            bez odpryskiwań. Studio jest przepiękne, a atmosfera bardzo relaksująca."
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">MN</div>
+            <div>
+              <span class="testimonial-card__name">Magdalena Nowak</span>
+              <span class="testimonial-card__service">Manicure hybrydowy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__text">
+            "Laminacja brwi zmieniła moje codzienne przygotowania — wreszcie budzę się
+            z idealnymi brwiami! Profesjonalna obsługa i cudowne efekty. Gorąco polecam!"
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">KW</div>
+            <div>
+              <span class="testimonial-card__name">Katarzyna Wiśniewska</span>
+              <span class="testimonial-card__service">Laminacja brwi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BOOKING ============ -->
+  <section class="booking section" id="booking">
+    <div class="container">
+      <div class="booking__grid">
+        <div class="booking__info">
+          <span class="section__label">Rezerwacja</span>
+          <h2 class="section__title">Zarezerwuj swoją<br>metamorfozę</h2>
+          <p class="booking__text">
+            Wypełnij formularz, a my skontaktujemy się z Tobą w ciągu 24 godzin,
+            aby potwierdzić termin. Możesz też zarezerwować wizytę bezpośrednio
+            przez nasz system online.
+          </p>
+          <a href="#" class="btn btn--secondary">
+            <!-- Replace # with Calendly or booking link -->
+            Rezerwuj przez Calendly
+          </a>
+          <div class="booking__features">
+            <div class="booking__feature">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Potwierdzenie w 24h</span>
+            </div>
+            <div class="booking__feature">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Bezpłatna konsultacja</span>
+            </div>
+            <div class="booking__feature">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Możliwość odwołania do 24h przed</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="booking__form" id="bookingForm" novalidate>
+          <div class="form__group">
+            <label for="name" class="form__label">Imię i nazwisko</label>
+            <input type="text" id="name" name="name" class="form__input" placeholder="Anna Kowalska" required>
+          </div>
+          <div class="form__group">
+            <label for="phone" class="form__label">Telefon</label>
+            <input type="tel" id="phone" name="phone" class="form__input" placeholder="+48 123 456 789" required>
+          </div>
+          <div class="form__group">
+            <label for="email" class="form__label">Email</label>
+            <input type="email" id="email" name="email" class="form__input" placeholder="anna@email.com" required>
+          </div>
+          <div class="form__group">
+            <label for="service" class="form__label">Usługa</label>
+            <select id="service" name="service" class="form__input form__select" required>
+              <option value="" disabled selected>Wybierz usługę</option>
+              <optgroup label="Rzęsy">
+                <option value="lashes-classic">Rzęsy 1:1</option>
+                <option value="lashes-volume">Volume 2-3D</option>
+                <option value="lashes-mega">Mega Volume 4-6D</option>
+                <option value="lashes-refill">Uzupełnienie</option>
+              </optgroup>
+              <optgroup label="Paznokcie">
+                <option value="nails-hybrid">Manicure hybrydowy</option>
+                <option value="nails-gel">Przedłużanie żelowe</option>
+                <option value="nails-combo">Manicure + pedicure</option>
+              </optgroup>
+              <optgroup label="Brwi">
+                <option value="brows-lamination">Laminacja brwi</option>
+                <option value="brows-henna">Henna pudrowa</option>
+                <option value="brows-microblading">Microblading</option>
+              </optgroup>
+              <optgroup label="Pielęgnacja">
+                <option value="skin-cleansing">Oczyszczanie manualne</option>
+                <option value="skin-peel">Peeling chemiczny</option>
+                <option value="skin-hydration">Zabieg nawilżający</option>
+              </optgroup>
+            </select>
+          </div>
+          <div class="form__group">
+            <label for="date" class="form__label">Preferowany termin</label>
+            <input type="date" id="date" name="date" class="form__input" required>
+          </div>
+          <div class="form__group">
+            <label for="message" class="form__label">Wiadomość (opcjonalnie)</label>
+            <textarea id="message" name="message" class="form__input form__textarea" placeholder="Dodatkowe informacje..." rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Wyślij zapytanie</button>
+          <p class="form__note">Odpowiadamy w ciągu 24 godzin. Twoje dane są bezpieczne.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">Kontakt</span>
+        <h2 class="section__title">Znajdź nas</h2>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__card">
+          <svg class="contact__icon" viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+          <h3>Adres</h3>
+          <p>ul. Kwiatowa 15/2<br>00-001 Warszawa</p>
+        </div>
+        <div class="contact__card">
+          <svg class="contact__icon" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="1.5"/></svg>
+          <h3>Telefon</h3>
+          <p><a href="tel:+48123456789">+48 123 456 789</a></p>
+        </div>
+        <div class="contact__card">
+          <svg class="contact__icon" viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="1.5"/><path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="1.5"/></svg>
+          <h3>Email</h3>
+          <p><a href="mailto:hello@lumiere-beauty.pl">hello@lumiere-beauty.pl</a></p>
+        </div>
+        <div class="contact__card">
+          <svg class="contact__icon" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <h3>Godziny otwarcia</h3>
+          <p>Pon — Pt: 9:00 — 19:00<br>Sob: 9:00 — 15:00</p>
+        </div>
+      </div>
+
+      <div class="contact__social">
+        <a href="#" class="contact__social-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+        </a>
+        <a href="#" class="contact__social-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#" class="contact__social-link" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M9 12a4 4 0 104 4V4c1.5 2.5 4 3 6 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo">
+            <span class="nav__logo-text">Lumière</span>
+            <span class="nav__logo-sub">Beauty Studio</span>
+          </a>
+          <p class="footer__tagline">Premium beauty experience w sercu miasta.</p>
+        </div>
+        <div class="footer__nav">
+          <h4>Nawigacja</h4>
+          <ul>
+            <li><a href="#about">O nas</a></li>
+            <li><a href="#services">Usługi</a></li>
+            <li><a href="#gallery">Portfolio</a></li>
+            <li><a href="#testimonials">Opinie</a></li>
+          </ul>
+        </div>
+        <div class="footer__nav">
+          <h4>Usługi</h4>
+          <ul>
+            <li><a href="#services">Rzęsy</a></li>
+            <li><a href="#services">Paznokcie</a></li>
+            <li><a href="#services">Brwi</a></li>
+            <li><a href="#services">Pielęgnacja</a></li>
+          </ul>
+        </div>
+        <div class="footer__nav">
+          <h4>Kontakt</h4>
+          <ul>
+            <li><a href="tel:+48123456789">+48 123 456 789</a></li>
+            <li><a href="mailto:hello@lumiere-beauty.pl">hello@lumiere-beauty.pl</a></li>
+            <li><a href="#booking">Umów wizytę</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Lumière Beauty Studio. Wszelkie prawa zastrzeżone.</p>
+        <p><a href="#">Polityka prywatności</a> · <a href="#">Regulamin</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
