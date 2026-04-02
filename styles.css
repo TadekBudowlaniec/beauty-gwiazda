@@ -173,7 +173,10 @@ ul { list-style: none; }
   right: 0;
   z-index: 1000;
   padding: 1.25rem 0;
-  transition: all var(--transition);
+  transition: background var(--transition), padding var(--transition), box-shadow var(--transition), backdrop-filter var(--transition), -webkit-backdrop-filter var(--transition);
+  will-change: background, padding;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
 }
 
 .nav.scrolled {
@@ -1103,6 +1106,7 @@ ul { list-style: none; }
     right: -100%;
     width: 100%;
     height: 100vh;
+    height: 100dvh;
     background: var(--clr-cream);
     flex-direction: column;
     justify-content: center;
